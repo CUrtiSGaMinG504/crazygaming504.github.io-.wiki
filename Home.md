@@ -90,3 +90,16 @@
 
 (https://raw.githubusercontent.com/CUrtiSGaMinG504/crazygaming504.github.io-/refs/heads/main/docs/Snowed%20In%20Inner%20Lab%20Experiments.png)
 
+(https://raw.githubusercontent.com/CUrtiSGaMinG504/crazygaming504.github.io-/refs/heads/main/docs/Snowed%20In%20Number%2012.png)
+
+
+
+
+
+
+
+
+
+
+
+
