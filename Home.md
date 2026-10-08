@@ -136,7 +136,7 @@
 
 (https://raw.githubusercontent.com/CUrtiSGaMinG504/crazygaming504.github.io-/refs/heads/main/docs/Snowed%20In%20Freezer%20Test%20Tubes%201%20Status%20Alive.png)
 
-
+(https://raw.githubusercontent.com/CUrtiSGaMinG504/crazygaming504.github.io-/refs/heads/main/docs/Snowed%20In%20Freezer%20Test%20Tubes%202%20Status%20Dead.png)
 
 
 
