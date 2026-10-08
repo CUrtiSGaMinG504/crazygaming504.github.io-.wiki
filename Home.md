@@ -156,5 +156,6 @@
 
 (https://raw.githubusercontent.com/CUrtiSGaMinG504/crazygaming504.github.io-/refs/heads/main/docs/Snowed%20In%20Hidden%20Lab%20Exit%20Ladder%20Pathway.png)
 
+(https://raw.githubusercontent.com/CUrtiSGaMinG504/crazygaming504.github.io-/refs/heads/main/docs/Snowed%20In%20Hidden%20Lab%20Room%20Exit%20Ladder.png)
 
 
