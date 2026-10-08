@@ -102,6 +102,7 @@
 
 (https://raw.githubusercontent.com/CUrtiSGaMinG504/crazygaming504.github.io-/refs/heads/main/docs/Snowed%20In%20Computer%20Password%20Prompt.png)
 
+(https://github.com/CUrtiSGaMinG504/crazygaming504.github.io-/blob/main/docs/Snowed%20In%20Enter%20Password.png)
 
 
 
