@@ -117,3 +117,10 @@
 (https://raw.githubusercontent.com/CUrtiSGaMinG504/crazygaming504.github.io-/refs/heads/main/docs/Snowed%20In%20Freezer%20Wooden%20Box%20Room.png)
 
 (https://raw.githubusercontent.com/CUrtiSGaMinG504/crazygaming504.github.io-/refs/heads/main/docs/Snowed%20In%20Freezer%20Wooden%20Box%20Open.png)
+
+(https://raw.githubusercontent.com/CUrtiSGaMinG504/crazygaming504.github.io-/refs/heads/main/docs/Snowed%20In%20Freezer%20Go%20Back%20Wall.png)
+
+
+
+
+
