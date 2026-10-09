@@ -200,5 +200,6 @@
 
 (https://raw.githubusercontent.com/CUrtiSGaMinG504/crazygaming504.github.io-/refs/heads/main/docs/Snowed%20In%20HOME%20couch%20envelope.png)
 
+(https://raw.githubusercontent.com/CUrtiSGaMinG504/crazygaming504.github.io-/refs/heads/main/docs/Snowed%20In%20HOME%20bookcase.png)
 
 
