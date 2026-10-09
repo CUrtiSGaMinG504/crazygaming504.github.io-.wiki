@@ -250,3 +250,7 @@
 
 (https://raw.githubusercontent.com/CUrtiSGaMinG504/crazygaming504.github.io-/refs/heads/main/docs/Snowed%20In%20LUCI%20Dog%20Collar%20Put%20Back.png)
 
+(https://raw.githubusercontent.com/CUrtiSGaMinG504/crazygaming504.github.io-/refs/heads/main/docs/Snowed%20In%20The%20Scarred%20Mans%20Book.png)
+
+
+
