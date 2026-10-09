@@ -169,3 +169,5 @@
 (https://raw.githubusercontent.com/CUrtiSGaMinG504/crazygaming504.github.io-/refs/heads/main/docs/Snowed%20In%20Storage%20Pathway%20Three.png)
 
 (https://raw.githubusercontent.com/CUrtiSGaMinG504/crazygaming504.github.io-/refs/heads/main/docs/Snowed%20In%20Storage%20Dead%20End.png)
+
+(https://raw.githubusercontent.com/CUrtiSGaMinG504/crazygaming504.github.io-/refs/heads/main/docs/Snowed%20In%20Storage%20Box%20Blocked%20Path.png)
