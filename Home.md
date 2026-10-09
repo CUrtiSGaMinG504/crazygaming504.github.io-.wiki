@@ -180,3 +180,5 @@
 
 (https://raw.githubusercontent.com/CUrtiSGaMinG504/crazygaming504.github.io-/refs/heads/main/docs/Snowed%20In%20Storage%20Pathway%20Fallen%20Debris.png)
 
+(https://raw.githubusercontent.com/CUrtiSGaMinG504/crazygaming504.github.io-/refs/heads/main/docs/Snowed%20In%20Storage%20Hidden%20Room%20Book.png)
+
