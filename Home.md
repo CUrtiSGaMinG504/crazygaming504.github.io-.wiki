@@ -242,3 +242,4 @@
 
 (https://raw.githubusercontent.com/CUrtiSGaMinG504/crazygaming504.github.io-/refs/heads/main/docs/Snowed%20In%20Glass%20Display%20Case%20Dog%20Collar.png)
 
+(https://raw.githubusercontent.com/CUrtiSGaMinG504/crazygaming504.github.io-/refs/heads/main/docs/Snowed%20In%20LUCI%20Taken%20Out%20Of%20Display%20Case.png)
