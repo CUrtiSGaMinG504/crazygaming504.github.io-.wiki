@@ -230,5 +230,7 @@
 
 (https://raw.githubusercontent.com/CUrtiSGaMinG504/crazygaming504.github.io-/refs/heads/main/docs/sddefault.jpg)
 
+(https://raw.githubusercontent.com/CUrtiSGaMinG504/crazygaming504.github.io-/refs/heads/main/docs/unnamed.jpg)
+
 
 
