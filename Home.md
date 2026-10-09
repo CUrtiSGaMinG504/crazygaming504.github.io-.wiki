@@ -188,5 +188,6 @@
 
 (https://raw.githubusercontent.com/CUrtiSGaMinG504/crazygaming504.github.io-/refs/heads/main/docs/Snowed%20In%20HOME%20elevator%20hallway.png)
 
+(https://raw.githubusercontent.com/CUrtiSGaMinG504/crazygaming504.github.io-/refs/heads/main/docs/Snowed%20In%20HOME%20elevator%20paper.png)
 
 
