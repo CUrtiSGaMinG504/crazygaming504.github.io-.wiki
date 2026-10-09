@@ -210,5 +210,5 @@
 
 (https://raw.githubusercontent.com/CUrtiSGaMinG504/crazygaming504.github.io-/refs/heads/main/docs/Snowed%20In%20HOME%20Machine%20Designs%20Log%20Screen.png)
 
-
+(https://raw.githubusercontent.com/CUrtiSGaMinG504/crazygaming504.github.io-/refs/heads/main/docs/Snowed%20In%20HOME%20Machine%20Logs.png)
 
