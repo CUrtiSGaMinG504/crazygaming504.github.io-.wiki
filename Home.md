@@ -294,6 +294,8 @@
 
 (https://raw.githubusercontent.com/CUrtiSGaMinG504/crazygaming504.github.io-/refs/heads/main/docs/Snowed%20In%20Dr.%20Shaler%20Hiemal%20Death.png)
 
+(https://raw.githubusercontent.com/CUrtiSGaMinG504/crazygaming504.github.io-/refs/heads/main/docs/Snowed%20In%20Dr.%20Shaler%20Hiemal%20being%20pushed%20off%20the%20balcony.png)
+
 
 
 
