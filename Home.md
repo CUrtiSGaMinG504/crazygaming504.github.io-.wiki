@@ -268,6 +268,7 @@
 
 (https://raw.githubusercontent.com/CUrtiSGaMinG504/crazygaming504.github.io-/refs/heads/main/docs/Snowed%20In%20Dr.%20Shaler%20Hiemal%20Balcony%20Gun.png)
 
+(https://raw.githubusercontent.com/CUrtiSGaMinG504/crazygaming504.github.io-/refs/heads/main/docs/Snowed%20In%20Dr.%20Shaler%20Hiemal%20looking%20at%20Alpha%20Lielukin.png)
 
 
 
