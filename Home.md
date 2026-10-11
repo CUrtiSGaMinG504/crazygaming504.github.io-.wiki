@@ -263,3 +263,13 @@
 (https://raw.githubusercontent.com/CUrtiSGaMinG504/crazygaming504.github.io-/refs/heads/main/docs/Snowed%20In%20Machine%20Balcony%20Doors%20Two.png)
 
 (https://raw.githubusercontent.com/CUrtiSGaMinG504/crazygaming504.github.io-/refs/heads/main/docs/Snowed%20In%20Dr.%20Shaler%20Hiemal.png)
+
+(https://raw.githubusercontent.com/CUrtiSGaMinG504/crazygaming504.github.io-/refs/heads/main/docs/Snowed%20In%20Dr.%20Shaler%20Hiemal%20Balcony%20Block.png)
+
+
+
+
+
+
+
+
