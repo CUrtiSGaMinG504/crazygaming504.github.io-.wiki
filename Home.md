@@ -324,3 +324,4 @@
 
 (https://raw.githubusercontent.com/CUrtiSGaMinG504/crazygaming504.github.io-/refs/heads/main/docs/Snowed%20In%20Cabin%20Kitchen%20Drink%20the%20GlacialX%2B.png)
 
+(https://raw.githubusercontent.com/CUrtiSGaMinG504/crazygaming504.github.io-/refs/heads/main/docs/Snowed%20In%20GlacialX%2B%20Bottle%20Waring%20Label%20Too%20Late.png)
