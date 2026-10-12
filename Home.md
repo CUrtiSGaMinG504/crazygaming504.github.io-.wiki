@@ -321,3 +321,6 @@
 (https://raw.githubusercontent.com/CUrtiSGaMinG504/crazygaming504.github.io-/refs/heads/main/docs/Snowed%20In%20Cabin%20Cabniets.png)
 
 (https://raw.githubusercontent.com/CUrtiSGaMinG504/crazygaming504.github.io-/refs/heads/main/docs/Snowed%20In%20GlacialX%2B%20Cabniet%20Bottle.png)
+
+(https://raw.githubusercontent.com/CUrtiSGaMinG504/crazygaming504.github.io-/refs/heads/main/docs/Snowed%20In%20Cabin%20Kitchen%20Drink%20the%20GlacialX%2B.png)
+
