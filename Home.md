@@ -362,5 +362,6 @@
 
 (https://raw.githubusercontent.com/CUrtiSGaMinG504/crazygaming504.github.io-/refs/heads/main/docs/Ginger%20pfp.jpg)
 
+(https://raw.githubusercontent.com/CUrtiSGaMinG504/crazygaming504.github.io-/refs/heads/main/docs/THAWEEDWAKKA%20pfp.png)
 
 
