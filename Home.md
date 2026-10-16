@@ -364,4 +364,4 @@
 
 (https://raw.githubusercontent.com/CUrtiSGaMinG504/crazygaming504.github.io-/refs/heads/main/docs/THAWEEDWAKKA%20pfp.png)
 
-
+(https://raw.githubusercontent.com/CUrtiSGaMinG504/crazygaming504.github.io-/refs/heads/main/docs/SCHELL%20GAMES%20LOGO%20pfp.png)
